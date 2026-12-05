@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: diagnostico-fallas-red-bayesiana
+    runtime: python
+    plan: free
+    buildCommand: python -m compileall .
+    startCommand: python app.py
+    healthCheckPath: /health
+    autoDeploy: true

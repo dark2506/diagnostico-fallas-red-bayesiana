@@ -1,0 +1,17 @@
+{
+  "combinaciones_por_tamano": {
+    "1": 17,
+    "2": 136,
+    "3": 680
+  },
+  "top1_menor_50_por_tamano": {
+    "1": 10,
+    "2": 86,
+    "3": 343
+  },
+  "total_combinaciones": 833,
+  "top1_menor_50": 439,
+  "max_error_normalizacion": 2.220446049250313e-16,
+  "criterio": "La probabilidad posterior de la primera causa es menor que 0.50.",
+  "normalizacion_correcta_1e_10": true
+}

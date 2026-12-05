@@ -1,0 +1,37 @@
+{
+  "verificaciones": [
+    {
+      "solicitud": "GET /",
+      "estado_esperado": 200,
+      "resultado": "aprobada"
+    },
+    {
+      "solicitud": "GET /health",
+      "estado_esperado": 200,
+      "resultado": "aprobada"
+    },
+    {
+      "solicitud": "POST / (S2,S3,S11)",
+      "estado_esperado": 200,
+      "resultado": "aprobada"
+    },
+    {
+      "solicitud": "POST /api/diagnostico",
+      "estado_esperado": 200,
+      "resultado": "aprobada"
+    },
+    {
+      "solicitud": "POST /api/diagnostico sin síntomas",
+      "estado_esperado": 400,
+      "resultado": "aprobada"
+    },
+    {
+      "solicitud": "GET /no-existe",
+      "estado_esperado": 404,
+      "resultado": "aprobada"
+    }
+  ],
+  "total": 6,
+  "aprobadas": 6,
+  "entorno": "Servidor local ThreadingHTTPServer; no equivale a prueba de despliegue remoto."
+}
